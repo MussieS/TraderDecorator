@@ -1,0 +1,4 @@
+<log><message>Reading trade data from URL: http://raw.githubusercontent.com/tgibbons-css/CIS3285_Unit9_F24/refs/heads/master/SingleResponsibilityPrinciple/trades.txt</message></log>
+<log><message>INFO: Connecting to database</message></log>
+<log><message>INFO: Going to open database connection</message></log>
+<log><message>ERROR: The Azure database is waking up. Please wait a moment, then try running the program again.</message></log>
